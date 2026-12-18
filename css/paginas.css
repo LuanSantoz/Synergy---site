@@ -1,0 +1,43 @@
+/* V3 · Componentes compartilhados. O tema base permanece em site.css. */
+nav [aria-current="page"] {color:var(--gold)}
+[hidden] {display:none!important}
+.galleryHead {margin-bottom:18px; flex-wrap:wrap}
+.galleryHead h2 {margin:6px 0 0}
+.controls {display:flex; gap:9px}
+.controls button {background:white; border:1px solid var(--line); border-radius:30px; min-width:46px; height:46px; font-size:22px}
+.controls #playSlide {background:var(--gold); min-width:102px; font-size:15px}
+.reel {padding:0; overflow:hidden}
+#stage {display:grid; place-items:center; width:100%; overflow:hidden; cursor:zoom-in}
+#stage img {height:clamp(260px,39vw,485px); width:100%; object-fit:contain; animation:enterSlide .42s ease-out}
+#stage .reverse {--offset:-16px}
+@keyframes enterSlide {from{opacity:.48;transform:translateX(var(--offset,16px))}to{opacity:1;transform:none}}
+.caption {padding:20px 26px; border-top:1px solid var(--line)}
+.caption a {font-weight:700; font-size:19px}
+#position {white-space:nowrap; color:#595955; font-variant-numeric:tabular-nums}
+.track {height:4px; background:#eee}
+.track div {background:var(--gold); height:100%; transition:width .4s ease}
+@media(prefers-reduced-motion:reduce){
+  #stage img {animation:none}
+  .track div {transition:none}
+}
+/* Títulos centrais e conteúdo em coluna única como na página institucional. */
+.corporate {padding-top:55px}
+.corporate .eyebrow {justify-content:center}
+.corporate h1 {text-align:center; margin:12px 0 36px}
+#story {max-width:960px; margin:0 auto 42px; font-size:18px; line-height:1.8}
+#story p {margin:0 0 1.2em; color:#373735; white-space:pre-line}
+#story a {text-decoration:underline}
+.inquiry {max-width:880px; margin:auto; padding:clamp(18px,4vw,46px)}
+.inquiry label {display:block; color:#222; font-size:15px; font-weight:600; margin-bottom:18px}
+.inquiry input,.inquiry textarea {display:block; width:100%; margin-top:6px; border:1px solid #cfceca; border-radius:10px; padding:13px; font:400 16px Roboto,Arial,sans-serif}
+.inquiry :focus-visible,.controls :focus-visible {outline:3px solid #ae8d00; outline-offset:2px}
+.inquiry p {font-size:14px; margin-bottom:18px}
+#review {margin-top:32px; border-top:1px solid var(--line); padding-top:24px}
+#native iframe {width:100%;border:0;display:block}
+@media(max-width:720px){
+  .corporate {padding-top:34px}
+  .caption {padding:15px}
+  .caption a,#story {font-size:16px}
+  .galleryHead h2 {font-size:28px}
+  #stage img {height:clamp(195px,58vw,310px)}
+}

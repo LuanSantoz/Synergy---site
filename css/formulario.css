@@ -1,0 +1,69 @@
+/* Carregado apenas dentro do formulário oficial incorporado. */
+@font-face {
+  font-family: Roboto;
+  src: url(../media/roboto.woff2);
+  font-weight: 100 900;
+}
+html,
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: white !important;
+}
+#fluentform_3 {
+  background: white !important;
+  font:
+    16px/1.5 Roboto,
+    Arial,
+    sans-serif !important;
+  color: #202020 !important;
+}
+#fluentform_3 label {
+  font:
+    600 15px/1.5 Roboto,
+    Arial,
+    sans-serif !important;
+  color: #202020 !important;
+}
+#fluentform_3
+  :is(
+    input:not([type="hidden"], [type="checkbox"], [type="radio"]),
+    select,
+    textarea
+  ) {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  display: block !important;
+  border: 1px solid #cfceca !important;
+  background: #fff !important;
+  color: #222 !important;
+  border-radius: 10px !important;
+  padding: 12px !important;
+  height: auto !important;
+  font:
+    400 16px/1.5 Roboto,
+    Arial,
+    sans-serif !important;
+}
+#fluentform_3 .synergySubject {
+  display: block;
+  margin: 0 0 20px;
+}
+#fluentform_3 .synergySubject input {
+  margin-top: 6px;
+}
+#fluentform_3 :focus-visible {
+  outline: 2px solid #ae8d00 !important;
+  outline-offset: 2px;
+}
+#fluentform_3 button[type="submit"] {
+  background: #f8d634 !important;
+  color: #191918 !important;
+  font:
+    700 16px Roboto,
+    Arial,
+    sans-serif !important;
+  padding: 15px 28px !important;
+  border: 0 !important;
+  border-radius: 36px !important;
+}

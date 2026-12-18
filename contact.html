@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en-US" translate="no" class="notranslate">
+  <head>
+    <!-- Idioma e metadados para navegadores e buscadores. -->
+    <meta charset="utf-8" />
+    <meta name="google" content="notranslate" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact us | Synergy Global Energy</title>
+    <meta
+      name="description"
+      content="Contact Synergy Global Energy for a 4-SEAL catalog, product information, or a quote."
+    />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/paginas.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <script defer src="js/interface.js"></script>
+    <!-- A ordem importa. Os dados devem carregar antes da lógica. -->
+    <script defer src="js/dados.js"></script>
+    <script defer src="js/paginas.js"></script>
+    <script defer src="js/site.js"></script>
+  </head>
+  <body data-page="contact">
+    <!-- Cabeçalho compartilhado. Repita mudanças de navegação nos quatro HTML. -->
+    <header>
+      <div class="wrap bar">
+        <a href="index.html"
+          ><img class="logo" src="media/logo.jpg" alt="Synergy Global Energy"
+        /></a>
+        <button id="toggle" aria-controls="menu" aria-expanded="false">
+          ☰ Menu
+        </button>
+        <nav id="menu">
+          <a href="index.html">Home</a>
+          <a href="index.html#catalog">Catalog</a>
+          <a href="index.html#media">Media</a>
+          <a id="company" href="about.html">About us</a>
+          <a class="contact" aria-current="page" href="contact.html">Contact</a>
+        </nav>
+        <button class="cta" id="quote">Request a quote</button>
+      </div>
+    </header>
+    <!-- No domínio oficial, o formulário ativo usa o envio e as validações do Fluent Forms. -->
+    <main class="wrap corporate" id="top">
+      <small class="eyebrow">Synergy Global Energy</small>
+      <h1>Contact <em>us</em></h1>
+      <section class="panel inquiry" aria-label="Contact form">
+        <!-- Em hospedagem externa, o formulário local prepara os dados para o canal oficial. -->
+        <form id="draft" hidden method="post">
+          <label
+            >Full name *<input
+              name="name"
+              autocomplete="name"
+              required
+              maxlength="120"
+              placeholder="Your full name"
+          /></label>
+          <label
+            >Email *<input
+              type="email"
+              name="email"
+              autocomplete="email"
+              required
+              maxlength="180"
+              placeholder="you@company.com"
+          /></label>
+          <label
+            >Phone number *<input
+              name="phone"
+              type="tel"
+              autocomplete="tel"
+              required
+              maxlength="40"
+              placeholder="Include country code"
+          /></label>
+          <label
+            >Company<input
+              name="company"
+              autocomplete="organization"
+              maxlength="150"
+              placeholder="Company name"
+          /></label>
+          <label
+            >Subject *<input
+              name="subject"
+              required
+              maxlength="160"
+              placeholder="How can we help?"
+          /></label>
+          <label
+            >Message *<textarea
+              name="message"
+              required
+              maxlength="4000"
+              rows="6"
+              placeholder="Tell us about your request."
+            ></textarea>
+          </label>
+          <p>
+            Review your message here, then complete the official form to send
+            it.
+          </p>
+          <button class="cta" type="submit">Review message →</button>
+        </form>
+        <div id="native"></div>
+        <div id="review" hidden>
+          <label
+            >Message for the Description field<textarea
+              rows="9"
+              readonly
+            ></textarea>
+          </label>
+          <p>
+            Copy this text, open the official form and paste it into
+            Description. Complete the required fields and select Send.
+          </p>
+          <div class="actions">
+            <button id="copy">Copy message</button
+            ><a
+              class="cta official"
+              target="_blank"
+              rel="noopener"
+              href="https://synergyglobales.com/contacto-new/"
+              >Open official form ↗</a
+            >
+          </div>
+        </div>
+        <noscript>
+          <a href="https://synergyglobales.com/contacto-new/">Open the official contact form ↗</a>
+        </noscript>
+      </section>
+    </main>
+    <!-- Rodapé e retorno ao topo da página atual. -->
+    <footer>
+      <div class="wrap bar">
+        <strong>Synergy Global Energy</strong>
+        <a class="contact" href="contact.html">Contact us ↗</a>
+      </div>
+    </footer>
+    <!-- Janela reutilizada pelas fotos e solicitações comerciais. -->
+    <dialog id="modal" aria-labelledby="titulo">
+      <div class="bar">
+        <b id="titulo"></b><button id="close" aria-label="Close">×</button>
+      </div>
+      <div id="content"></div>
+    </dialog>
+  </body>
+</html>

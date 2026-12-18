@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en-US" translate="no" class="notranslate">
+  <head>
+    <!-- Idioma e metadados para navegadores e buscadores. -->
+    <meta charset="utf-8" />
+    <meta name="google" content="notranslate" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About us | Synergy Global Energy</title>
+    <meta
+      name="description"
+      content="About Synergy Global Energy and our work in pipeline repair and maintenance."
+    />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/paginas.css" />
+    <!-- Texto institucional em itálico conforme o original fornecido pela Synergy. -->
+    <style>
+      #story[data-local] p {
+        font-style: italic;
+      }
+    </style>
+    <link rel="stylesheet" href="css/hero.css" />
+    <script defer src="js/interface.js"></script>
+    <!-- A ordem importa. Os dados devem carregar antes da lógica. -->
+    <script defer src="js/dados.js"></script>
+    <script defer src="js/paginas.js"></script>
+    <script defer src="js/site.js"></script>
+  </head>
+  <body data-page="about">
+    <!-- Cabeçalho compartilhado. Repita mudanças de navegação nos quatro HTML. -->
+    <header>
+      <div class="wrap bar">
+        <a href="index.html"
+          ><img class="logo" src="media/logo.jpg" alt="Synergy Global Energy"
+        /></a>
+        <button id="toggle" aria-controls="menu" aria-expanded="false">
+          ☰ Menu
+        </button>
+        <nav id="menu">
+          <a href="index.html">Home</a>
+          <a href="index.html#catalog">Catalog</a>
+          <a href="index.html#media">Media</a>
+          <a id="company" aria-current="page" href="about.html">About us</a>
+          <a class="contact" href="contact.html">Contact</a>
+        </nav>
+        <button class="cta" id="quote">Request a quote</button>
+      </div>
+    </header>
+    <!-- O texto vem da página institucional publicada. Não duplicar o cabeçalho do WordPress. -->
+    <main class="wrap corporate" id="top">
+      <small class="eyebrow">Synergy Global Energy</small>
+      <h1>About <em>us</em></h1>
+      <div id="story" data-local>
+        <p>
+          A Synergy, with distribution centers in Portugal and the United
+          States, is a company specialized in the development and manufacturing
+          of advanced solutions for the restoration and maintenance of pipelines
+          in the oil and gas industry. With a portfolio focused on emergency
+          repairs for pipelines, our mission is to ensure the continuity of
+          operations and the safety of infrastructures in sectors such as oil
+          and gas, as well as the petrochemical industry, where reliability is
+          essential. We work to minimize downtime and operational failure costs
+          by providing solutions that address the urgent needs of our clients.
+        </p>
+        <p>
+          Our commitment is to provide effective solutions that restore assets
+          to their original design specifications, ensuring operational
+          integrity. Our solutions are based on a combination of cutting-edge
+          composite materials that can reinforce and restore critical systems
+          with high durability and efficiency. We apply these composites
+          precisely to repair, reinforce, and protect pipelines and other vital
+          components, always in compliance with international standards, such as
+          ASME PCC2 and ISO TS 24817.
+        </p>
+        <p>
+          In addition to composite materials, we use innovative chemical
+          solutions that enhance repairs and increase the efficiency of
+          interventions. These products are formulated to optimize resistance
+          and protection for infrastructures, providing fast and durable repairs
+          in emergency situations. By combining advanced composites with
+          specialized chemicals, we are able to not only quickly restore the
+          integrity of systems but also ensure long-term protection against
+          future damage, such as corrosion, wear, and flame protection.
+        </p>
+        <p>
+          At Synergy, we believe that beyond our standard solutions, we can also
+          offer tailored solutions for each challenge. Therefore, our
+          engineering team is focused on providing customized alternatives
+          backed by technical knowledge and continuous innovation.
+        </p>
+        <p>
+          With a solid and responsible engineering approach, Synergy stands out
+          for its commitment to excellence. From the development of our products
+          to the execution of our services, we ensure that all solutions
+          provided meet the highest standards of quality and safety, ensuring
+          the continuity and success of our clients&#x27; operations.
+        </p>
+      </div>
+      <div class="actions">
+        <a class="cta" href="index.html#products">Explore products →</a
+        ><a href="contact.html">Contact us ↗</a>
+      </div>
+    </main>
+    <!-- Rodapé e retorno ao topo da página atual. -->
+    <footer>
+      <div class="wrap bar">
+        <strong>Synergy Global Energy</strong>
+        <a class="contact" href="contact.html">Contact us ↗</a>
+      </div>
+    </footer>
+    <!-- Janela reutilizada pelas fotos e solicitações comerciais. -->
+    <dialog id="modal" aria-labelledby="titulo">
+      <div class="bar">
+        <b id="titulo"></b><button id="close" aria-label="Close">×</button>
+      </div>
+      <div id="content"></div>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,516 @@
+
+/* 01 · Roboto local. Mantenha a fonte junto das mídias ao publicar. */
+@font-face {
+  font-family: Roboto;
+  src: url(../media/roboto.woff2);
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* 02 · Cores compartilhadas. Para mudar o amarelo dos botões, confira também o gradiente .cta. */
+:root {
+  --gold: #f8d634;
+  --ink: #191918;
+  --line: #e6e6e3;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-padding-top: 112px;
+}
+body {
+  margin: 0;
+  background: #f7f7f5;
+  color: var(--ink);
+  font: 16px/1.5 Roboto,Arial,sans-serif;
+}
+
+/* 03 · Largura da página e alinhamentos comuns. */
+.wrap {
+  width: min(86%,1160px);
+  margin: auto;
+}
+.bar,.counter,.actions,nav,.filters,label,.chips,.thumbs {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.bar {
+  justify-content: space-between;
+}
+
+/* 04 · Cabeçalho fixo e rodapé. Ajuste também scroll-padding-top se mudar a altura. */
+header,footer {
+  background: #050505;
+  color: white;
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+}
+header .bar {
+  height: 94px;
+}
+.logo {
+  width: 180px;
+  display: block;
+}
+nav {
+  margin-left: auto;
+  gap: 26px;
+  color: #ddd;
+}
+a,button,select {
+  cursor: pointer;
+  color: inherit;
+  text-decoration: none;
+}
+a:hover,.tools a,.detail a,.back {
+   text-decoration: underline;
+  text-underline-offset: 4px;
+}
+nav a:hover,.active,footer a:hover {
+  color: var(--gold);
+  text-decoration: none;
+}
+button,input,select {
+  font: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+button {
+  font-weight: 650;
+}
+button:hover {
+  filter: brightness(.94);
+}
+
+/* 05 · Ações principais de catálogo e orçamento. */
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  background: linear-gradient(115deg,#ffdf36,#ebc103);
+  color: #161612;
+  padding: 12px 24px;
+  font-weight: 750;
+  border-radius: 40px;
+  box-shadow: 0 8px 23px #c3a0001a;
+}
+.cta:hover {
+  box-shadow: 0 6px 20px #c3a00040;
+  text-decoration: none;
+}
+#toggle {
+  display: none;
+}
+
+/* 06 · Título de abertura, destaque e contador de resultados. */
+.hero {
+  align-items: end;
+  padding: 46px 0 38px;
+}
+small {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+}
+.eyebrow {
+  font-weight: 750;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.eyebrow:before {
+  content: "";
+  width: 30px;
+  height: 3px;
+  background: var(--gold);
+}
+h1,h2,p {
+  margin: 0;
+}
+h1 {
+  font-size: clamp(44px,5.6vw,78px);
+  line-height: .99;
+  letter-spacing: -.055em;
+  margin: 14px 0 16px;
+  font-weight: 800;
+}
+em {
+  font-style: normal;
+  color: #ba9900;
+}
+p,ul {
+  color: #626260;
+}
+.hero p,.detail p {
+  font-size: 18px;
+}
+
+/* 07 · Filtros, busca e botões por modelo. */
+.panel,article,.photos button {
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 6px 22px #17170008;
+  padding: 16px;
+}
+.filters {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 14px 24px;
+}
+label {
+  font-size: 13px;
+  color: #777;
+  gap: 8px;
+}
+.search {
+  color: #ad9000;
+}
+input {
+  color: #222;
+  font-size: 15px;
+  width: 210px;
+  padding: 9px 0;
+}
+select {
+  font-weight: bold;
+  color: #222;
+  padding: 8px 0;
+}
+.chips {
+  gap: 7px;
+  margin: 12px 0 21px;
+  padding: 12px 16px;
+  flex-wrap: wrap;
+}
+.chips button,#budget,#copy,.tools button,.empty button {
+  padding: 9px 15px;
+  border-radius: 30px;
+  background: #f8f8f7;
+  border: 1px solid #ecece9;
+  font-size: 13px;
+  color: #575755;
+}
+.chips [aria-pressed=true] {
+  background: var(--gold);
+  color: black;
+}
+
+/* 08 · Grades de cartões, páginas do catálogo, fotos e ficha individual. */
+.pages,.grid,.photos,.detail {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+}
+
+/* Seis prévias no computador. A regra móvel abaixo divide em três colunas. */
+.pages {
+  grid-template-columns: repeat(6,minmax(0,1fr));
+  gap: 12px;
+}
+.pages button {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  cursor: zoom-in;
+}
+.pages img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 1/1.414;
+  object-fit: contain;
+}
+.pages b {
+  position: absolute;
+  right: 5px;
+  bottom: 5px;
+  background: var(--gold);
+  border-radius: 4px;
+  width: 25px;
+  box-shadow: 0 2px 8px #0002;
+}
+.actions {
+  justify-content: center;
+  margin: 19px 0 32px;
+  flex-wrap: wrap;
+}
+.actions a:not(.cta) {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* 09 · Cartões. A margem automática mantém o botão alinhado no rodapé. */
+article {
+  display: flex;
+  flex-direction: column;
+  padding: 23px;
+  transition: .2s;
+}
+article:hover,.photos button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px #17170012;
+}
+article img,.photos img,#zoom img,.viewer img,.thumbs img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  display: block;
+  padding: 16px;
+}
+article h2 {
+  font-size: 23px;
+  margin: 17px 0 6px;
+}
+h2 {
+  font-size: 34px;
+  letter-spacing: -.035em;
+  margin: 8px 0 20px;
+}
+article p {
+  font-size: 15px;
+}
+ul {
+  padding-left: 18px;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+li {
+  padding: 3px;
+}
+li::marker {
+  color: #b89b05;
+}
+article .cta {
+  margin-top: auto;
+  align-self: start;
+  border-radius: 10px;
+  padding: 10px 17px;
+  font-size: 14px;
+}
+
+/* 10 · Galeria de mídias. */
+#media {
+  margin-top: 64px;
+}
+.photos {
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 14px;
+}
+.photos img {
+  height: 150px;
+  padding: 0 0 10px;
+}
+.photos button {
+  font-size: 14px;
+}
+footer {
+  margin-top: 75px;
+  padding: 35px 0;
+}
+
+/* 11 · Página de produto e miniaturas. */
+.back {
+  display: inline-block;
+  margin: 30px 0;
+}
+.detail {
+  grid-template-columns: 1fr 1fr;
+  gap: 5%;
+  align-items: center;
+  margin-bottom: 58px;
+}
+.detail h1 {
+  font-size: clamp(38px,4vw,60px);
+}
+.detail .actions {
+  justify-content: start;
+}
+#zoom {
+  width: 100%;
+  cursor: zoom-in;
+}
+#zoom img {
+  height: 345px;
+}
+.thumbs {
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.thumbs img {
+  width: 62px;
+  height: 57px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+
+/* 12 · Galeria ampliada e formulário de solicitação. */
+dialog {
+  width: min(94%,680px);
+  border: 0;
+  border-radius: 18px;
+  padding: 0;
+}
+dialog::backdrop {
+  background: #000b;
+}
+dialog .bar,.request {
+  padding: 12px 22px;
+}
+#close {
+  font-size: 28px;
+  width: 40px;
+}
+.viewer img {
+  height: 65vh;
+  padding: 0;
+}
+textarea {
+  font: inherit;
+  width: 100%;
+  resize: vertical;
+  margin-top: 16px;
+  padding: 12px;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+}
+.empty {
+  grid-column: 1/-1;
+  text-align: center;
+}
+
+/* 13 · Tablet e notebook. Menu recolhido e duas colunas. */
+@media(max-width:1120px){
+
+/* 03 · Largura da página e alinhamentos comuns. */
+  .wrap {
+    width: 92%;
+  }
+  #toggle {
+    display: block;
+    margin-left: auto;
+  }
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    background: #080808;
+    left: 0;
+    right: 0;
+    padding: 24px;
+    flex-wrap: wrap;
+  }
+  nav.open {
+    display: flex;
+  }
+  .grid,.photos {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+
+/* 14 · Celular. Uma coluna de produtos e duas de mídias. */
+@media(max-width:720px){
+  header .bar {
+    height: 72px;
+    gap: 9px;
+  }
+  .logo {
+    width: min(34vw,150px);
+  }
+  header button {
+    font-size: 13px;
+  }
+  header .cta {
+    padding: 10px 13px;
+  }
+
+/* 06 · Título de abertura, destaque e contador de resultados. */
+  .hero {
+    display: block;
+    padding: 30px 0 18px;
+  }
+  .hero p {
+    font-size: 16px;
+  }
+  h1 {
+    font-size: clamp(36px,9.6vw,54px);
+  }
+  .filters,.chips {
+    padding: 10px;
+    gap: 5px;
+  }
+  .filters label {
+    font-size: 12px;
+  }
+  .search,input {
+    width: 100%;
+  }
+  .chips button {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+  .pages {
+    grid-template-columns: repeat(3,1fr);
+    gap: 6px;
+    padding: 8px;
+  }
+  .pages b {
+    font-size: 11px;
+    width: 18px;
+  }
+  .actions {
+    gap: 12px;
+    font-size: 14px;
+  }
+  .actions .cta {
+    padding: 12px 16px;
+  }
+  .grid,.detail {
+    grid-template-columns: 100%;
+    gap: 18px;
+  }
+  .photos {
+    gap: 8px;
+  }
+  .photos button {
+    padding: 8px;
+    font-size: 12px;
+  }
+  .photos img {
+    height: 110px;
+  }
+  #zoom img {
+    height: 235px;
+  }
+  footer .bar {
+    flex-wrap: wrap;
+    font-size: 14px;
+  }
+}
+
+
+/* 15 · Ajuste do botão em inglês para telas estreitas. */
+@media(max-width:400px){
+  header .bar {
+    gap: 5px;
+  }
+  .logo {
+    width: 30vw;
+  }
+  header .cta {
+    padding: 9px 10px;
+    font-size: 12px;
+  }
+  #toggle {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-US" translate="no" class="notranslate">
+  <head>
+    <!-- Idioma e metadados para navegadores e buscadores. -->
+    <meta charset="utf-8" />
+    <meta name="google" content="notranslate" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>4-SEAL® Products | Synergy Global Energy</title>
+    <meta
+      name="description"
+      content="Explore Synergy Global Energy’s 4-SEAL clamps, straps, and magnetic solutions for industrial leak repair."
+    />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/paginas.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <script defer src="js/interface.js"></script>
+    <!-- A ordem importa. Os dados devem carregar antes da lógica. -->
+    <script defer src="js/dados.js"></script>
+    <script defer src="js/paginas.js"></script>
+    <script defer src="js/site.js"></script>
+  </head>
+  <!-- A presença de data-detail ativa o carregamento por ID. -->
+  <body data-detail="true">
+    <!-- Cabeçalho compartilhado. Repita mudanças de navegação nos quatro HTML. -->
+    <header>
+      <div class="wrap bar">
+        <a href="index.html"
+          ><img class="logo" src="media/logo.jpg" alt="Synergy Global Energy"
+        /></a>
+        <button id="toggle" aria-controls="menu" aria-expanded="false">
+          ☰ Menu
+        </button>
+        <nav id="menu">
+          <a href="index.html">Home</a>
+          <a href="index.html#catalog">Catalog</a>
+          <a href="index.html#media">Media</a>
+          <a id="company" href="about.html">About us</a>
+          <a class="contact" href="contact.html">Contact</a>
+        </nav>
+        <button class="cta" id="quote">Request a quote</button>
+      </div>
+    </header>
+
+    <!-- Conteúdo montado por site.js. O bloco noscript atende quem desativou JavaScript. -->
+    <main class="wrap" id="products">
+      <noscript>Please enable JavaScript to view the 4-SEAL product line.</noscript>
+    </main>
+    <!-- Rodapé e retorno ao topo da página atual. -->
+    <footer>
+      <div class="wrap bar">
+        <strong>Synergy Global Energy</strong>
+        <a class="contact" href="contact.html">Contact us ↗</a>
+      </div>
+    </footer>
+    <!-- Janela reutilizada pelas fotos e solicitações comerciais. -->
+    <dialog id="modal" aria-labelledby="titulo">
+      <div class="bar">
+        <b id="titulo"></b><button id="close" aria-label="Close">×</button>
+      </div>
+      <div id="content"></div>
+    </dialog>
+  </body>
+</html>
